@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "notebooks",
+      "name": "Notebooks corporativos",
+      "description": "Seleção de notebooks para equipes de desenvolvimento.",
+      "icon": "laptop",
+      "demonstrative": true,
+      "criteria": [
+        {
+          "id": "desempenho",
+          "code": "C1",
+          "name": "Desempenho (CPU/RAM)",
+          "type": "BENEFIT",
+          "unit": "pontos de benchmark",
+          "description": "Pontuação em benchmark de processamento."
+        },
+        {
+          "id": "preco",
+          "code": "C2",
+          "name": "Preço",
+          "type": "COST",
+          "unit": "R$",
+          "description": "Valor total de compra (quanto menor, melhor)."
+        },
+        {
+          "id": "bateria",
+          "code": "C3",
+          "name": "Autonomia da bateria",
+          "type": "BENEFIT",
+          "unit": "horas",
+          "description": "Tempo estimado de uso contínuo longe da tomada."
+        },
+        {
+          "id": "peso",
+          "code": "C4",
+          "name": "Peso",
+          "type": "COST",
+          "unit": "kg",
+          "description": "Massa do equipamento (quanto menor, melhor)."
+        },
+        {
+          "id": "construcao",
+          "code": "C5",
+          "name": "Qualidade de construção",
+          "type": "BENEFIT",
+          "unit": "nota de 1 a 10",
+          "description": "Avaliação de chassi, tela e teclado."
+        }
+      ],
+      "products": [
+        {
+          "id": "nb_a",
+          "name": "Notebook A — Workstation",
+          "model": "Modelo Demo WS-1",
+          "manufacturer": "Fabricante Demonstrativo",
+          "description": "Foco em altíssimo desempenho de processamento (estação de trabalho). Dados fictícios.",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/MacBook_Pro_16_%28M1_Pro%2C_2021%29_-_Wikipedia.jpg/960px-MacBook_Pro_16_%28M1_Pro%2C_2021%29_-_Wikipedia.jpg",
+          "values": {
+            "desempenho": 9100,
+            "preco": 11800,
+            "bateria": 6,
+            "peso": 2.4,
+            "construcao": 8
+          }
+        },
+        {
+          "id": "nb_b",
+          "name": "Notebook B — Ultrabook",
+          "model": "Modelo Demo UB-2",
+          "manufacturer": "Fabricante Demonstrativo",
+          "description": "Foco em ultraportabilidade e bateria (ultrabook premium). Dados fictícios.",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Asus_ZenBook_20240811_HOF4954_RAW-Export_ALPHA.png/960px-Asus_ZenBook_20240811_HOF4954_RAW-Export_ALPHA.png",
+          "values": {
+            "desempenho": 6800,
+            "preco": 8900,
+            "bateria": 15,
+            "peso": 1.1,
+            "construcao": 7
+          }
+        },
+        {
+          "id": "nb_c",
+          "name": "Notebook C — Intermediário",
+          "model": "Modelo Demo IN-3",
+          "manufacturer": "Fabricante Demonstrativo",
+          "description": "Opção de custo-benefício intermediário. Dados fictícios.",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/DELL_XPS_13_and_15_%2837080596413%29.jpg/960px-DELL_XPS_13_and_15_%2837080596413%29.jpg",
+          "values": {
+            "desempenho": 5900,
+            "preco": 5200,
+            "bateria": 9,
+            "peso": 1.7,
+            "construcao": 6
+          }
+        },
+        {
+          "id": "nb_d",
+          "name": "Notebook D — Robusto",
+          "model": "Modelo Demo RB-4",
+          "manufacturer": "Fabricante Demonstrativo",
+          "description": "Construção robusta e tela de alta resolução. Dados fictícios.",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Open_Lenovo_ThinkPad_X220_with_Norwegian_%28NO%29_Chicony_keyboard_FRU_45N2161.jpg/960px-Open_Lenovo_ThinkPad_X220_with_Norwegian_%28NO%29_Chicony_keyboard_FRU_45N2161.jpg",
+          "values": {
+            "desempenho": 5100,
+            "preco": 6700,
+            "bateria": 8,
+            "peso": 2.6,
+            "construcao": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "smartphones",
+      "name": "Smartphones premium",
+      "description": "Comparação de smartphones de alto desempenho.",
+      "icon": "phone",
+      "demonstrative": true,
+      "criteria": [
+        {
+          "id": "desempenho",
+          "code": "C1",
+          "name": "Desempenho (Geekbench)",
+          "type": "BENEFIT",
+          "unit": "pontos",
+          "description": "Pontuação em benchmark de CPU."
+        },
+        {
+          "id": "preco",
+          "code": "C2",
+          "name": "Preço",
+          "type": "COST",
+          "unit": "R$",
+          "description": "Preço de venda (quanto menor, melhor)."
+        },
+        {
+          "id": "camera",
+          "code": "C3",
+          "name": "Qualidade das câmeras",
+          "type": "BENEFIT",
+          "unit": "nota de 1 a 10",
+          "description": "Avaliação qualitativa do conjunto de câmeras."
+        },
+        {
+          "id": "autonomia",
+          "code": "C4",
+          "name": "Autonomia",
+          "type": "BENEFIT",
+          "unit": "horas em teste padronizado",
+          "description": "Duração em teste padronizado de uso misto (não mistura mAh com W)."
+        },
+        {
+          "id": "armazenamento",
+          "code": "C5",
+          "name": "Armazenamento interno",
+          "type": "BENEFIT",
+          "unit": "GB",
+          "description": "Capacidade de armazenamento interno."
+        }
+      ],
+      "products": [
+        {
+          "id": "sp_a",
+          "name": "Smartphone Flagship A",
+          "model": "Modelo Demo FL-1",
+          "manufacturer": "Fabricante Demonstrativo",
+          "description": "Topo de linha com melhor desempenho. Dados fictícios.",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Back_of_the_iPhone_14_Pro.jpg/960px-Back_of_the_iPhone_14_Pro.jpg",
+          "values": {
+            "desempenho": 7200,
+            "preco": 8999,
+            "camera": 9,
+            "autonomia": 14,
+            "armazenamento": 512
+          }
+        },
+        {
+          "id": "sp_b",
+          "name": "Smartphone B — Foco em câmera",
+          "model": "Modelo Demo CM-2",
+          "manufacturer": "Fabricante Demonstrativo",
+          "description": "Prioriza o conjunto fotográfico. Dados fictícios.",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/IPhone_14_Pro_cameras.jpg/960px-IPhone_14_Pro_cameras.jpg",
+          "values": {
+            "desempenho": 6500,
+            "preco": 7499,
+            "camera": 10,
+            "autonomia": 13,
+            "armazenamento": 256
+          }
+        },
+        {
+          "id": "sp_c",
+          "name": "Smartphone C — Custo-benefício",
+          "model": "Modelo Demo CB-3",
+          "manufacturer": "Fabricante Demonstrativo",
+          "description": "Equilíbrio entre preço e recursos. Dados fictícios.",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Google_Pixel_XL_smartphone_%2830155264605%29.jpg/960px-Google_Pixel_XL_smartphone_%2830155264605%29.jpg",
+          "values": {
+            "desempenho": 5600,
+            "preco": 3999,
+            "camera": 7,
+            "autonomia": 15,
+            "armazenamento": 128
+          }
+        },
+        {
+          "id": "sp_d",
+          "name": "Smartphone D — Bateria",
+          "model": "Modelo Demo BT-4",
+          "manufacturer": "Fabricante Demonstrativo",
+          "description": "Foco em autonomia de bateria. Dados fictícios.",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Samsung_Galaxy_%28Onyx_Black%29_-_Front.jpg/960px-Samsung_Galaxy_%28Onyx_Black%29_-_Front.jpg",
+          "values": {
+            "desempenho": 5300,
+            "preco": 4999,
+            "camera": 6,
+            "autonomia": 22,
+            "armazenamento": 256
+          }
+        }
+      ]
+    }
+  ]
+}

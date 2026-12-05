@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Pondera" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/pondera_blue</item>
+        <item name="android:windowBackground">@color/pondera_white</item>
+    </style>
+</resources>
