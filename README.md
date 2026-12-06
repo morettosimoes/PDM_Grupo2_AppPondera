@@ -7,7 +7,7 @@ App Android (Kotlin, Jetpack Compose, MVVM) da disciplina FACOM32503 (UFU). O us
 Categorias: **Notebooks corporativos** e **Smartphones premium** (dados **demonstrativos**, fictícios).
 
 ## Como abrir e rodar
-1. Android Studio (Ladybug ou mais novo), JDK 17+ (configurado em `gradle.properties` para JBR 21). Abra a pasta `Pondera/`.
+1. Android Studio (Ladybug ou mais novo), JDK 17+ (ou JBR embutido do Android Studio). Abra a pasta `Pondera/`.
 2. Testes do núcleo (JVM) + verificação JaCoCo (mínimo de 90% no pacote `engine`):
    ```bash
    ./gradlew :core:check
