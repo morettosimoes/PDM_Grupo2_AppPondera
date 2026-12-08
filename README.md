@@ -1,4 +1,4 @@
-# Pondera — Avaliação Comparativa Multicritério de Produtos (AHP-TOPSIS)
+# Pondera - Avaliação Comparativa Multicritério de Produtos (AHP-TOPSIS)
 
 Trabalho final da disciplina **Programação para Dispositivos Móveis (FACOM32503)** — Bacharelado em Sistemas de Informação, Universidade Federal de Uberlândia (UFU), semestre **2026/2**.
 
