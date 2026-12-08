@@ -42,6 +42,17 @@ Aplicativo Android desenvolvido em **Kotlin**, **Jetpack Compose** e arquitetura
 
 ---
 
+## Instalação (APK)
+
+O instalador compilado (**`app-debug.apk`**) está disponível na aba de **Releases** deste repositório:
+
+**[Baixar Pondera v1.0.0 (APK)](https://github.com/morettosimoes/PDM_Grupo2_AppPondera/releases/latest)**
+
+### Como instalar no Android:
+1. Acesse o link acima pelo navegador do seu celular ou computador.
+2. Em **Assets**, baixe o arquivo `app-debug.apk`.
+3. Abra o arquivo baixado no dispositivo Android e autorize a opção **"Instalar apps desconhecidos"** (caso solicitado pelo sistema).
+
 ## Fonte de Dados Remota (HTTPS / JSON)
 
 O catálogo de categorias, critérios e produtos é servido via JSON estático hospedado no GitHub Pages (esquema documentado em `docs/DATA_MODEL.md` e arquivo publicado a partir de `docs/catalog.json`):
