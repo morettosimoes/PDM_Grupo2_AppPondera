@@ -82,11 +82,13 @@ class UiTests {
 
     /** T15: vencedor em cartão destacado e pesos AHP visíveis. */
     @Test fun t15_rankingShowsWinnerAndWeights() {
+        rule.mainClock.autoAdvance = false
         val js = EvaluationUiState.pairsOf(5).map { (i, j) -> Judgment(i, j, 1) }
         val report = EvaluationRunner.run(
             EvaluationInput("k", "Categoria teste", true, criteria, products, products.map { p -> criteria.map { values.getValue(p.id).getValue(it.id) } }, js)
         )
         rule.setContent { PonderaTheme { RankingContent(ResultUiState(report, 0L), {}, {}) } }
+        rule.mainClock.advanceTimeBy(1000)
         rule.onNodeWithTag("winner-card").assertIsDisplayed()
         rule.onNodeWithTag("weights-section").assertExists()
     }
