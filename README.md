@@ -1,4 +1,5 @@
-# Pondera - Avaliação Comparativa Multicritério de Produtos (AHP-TOPSIS)
+# PDM_Grupo2_AppPondera
+Trabalho final da matéria Programação Para Dispositivos Móveis (PDM), semestre 2026/2. Integrantes do grupo (2): Ananda Carolliny de Sá e Silva, Eduardo Candido Guimarães, Murilo Moretto Simões e Willian de Souza Franco. 
 
 Trabalho final da disciplina **Programação para Dispositivos Móveis (FACOM32503)** — Bacharelado em Sistemas de Informação, Universidade Federal de Uberlândia (UFU), semestre **2026/2**.
 
